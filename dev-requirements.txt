@@ -1,6 +1,6 @@
 art==6.5
 Pillow==11.3.0
-lxml==6.1.0
+lxml==6.2.1
 setuptools>=40.8.0
 vulture>=1.0
 bandit>=1.5.1
